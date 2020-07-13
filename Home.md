@@ -10,7 +10,7 @@
 
 
 ### consts
-- [query]("./../consts-config.md")
+- [query](consts-config.md)
 
 ### cache
 ```json
@@ -26,7 +26,7 @@
 - type
   - db
   - es
-    - [aggs]("./es-query.md")
+    - [aggs](es-query.md)
     - list
   - batch
 - filters
