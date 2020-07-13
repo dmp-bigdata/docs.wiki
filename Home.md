@@ -23,6 +23,12 @@
 }
 ```
 ### cases
-- db
-- es
-- batch
+- type
+  - db
+  - es
+  - batch
+- filters
+  - delete
+  - json
+  - reserve
+  
