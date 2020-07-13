@@ -10,7 +10,7 @@
 
 
 ### consts
-- [query](consts-config.md)
+- [query](https://github.com/dmp-bigdata/docs/wiki/consts-config)
 
 ### cache
 ```json
@@ -26,7 +26,7 @@
 - type
   - db
   - es
-    - [aggs](es-query.md)
+    - [aggs](https://github.com/dmp-bigdata/docs/wiki/es-query)
     - list
   - batch
 - filters
