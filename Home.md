@@ -26,6 +26,8 @@
 - type
   - db
   - es
+    - [aggs]("./es-query.md")
+    - list
   - batch
 - filters
   - delete
