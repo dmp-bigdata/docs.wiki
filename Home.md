@@ -10,7 +10,7 @@
 
 
 ### consts
-- query
+- [query]("./../consts-config.md")
 
 ### cache
 ```json
