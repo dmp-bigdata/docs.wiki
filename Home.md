@@ -11,8 +11,10 @@
 
 ### consts
 - [query](https://github.com/dmp-bigdata/docs/wiki/consts-config)
-- [cut]
-- [merge]
+- [cut](https://github.com/dmp-bigdata/docs/wiki/consts-config)
+- [merge](https://github.com/dmp-bigdata/docs/wiki/consts-config)
+- [script-date](https://github.com/dmp-bigdata/docs/wiki/consts-config)
+- [format-date](https://github.com/dmp-bigdata/docs/wiki/consts-config)
 
 ### cache
 ```json
