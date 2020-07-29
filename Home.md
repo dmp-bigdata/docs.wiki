@@ -10,11 +10,11 @@
 
 
 ### consts
-- [query](https://github.com/dmp-bigdata/docs/wiki/consts-config)
-- [cut](https://github.com/dmp-bigdata/docs/wiki/consts-config)
-- [merge](https://github.com/dmp-bigdata/docs/wiki/consts-config)
-- [script-date](https://github.com/dmp-bigdata/docs/wiki/consts-config)
-- [format-date](https://github.com/dmp-bigdata/docs/wiki/consts-config)
+- [query](https://github.com/dmp-bigdata/docs/wiki/consts-config#consts-typequery)
+- [cut](https://github.com/dmp-bigdata/docs/wiki/consts-config#consts-typecut)
+- [merge](https://github.com/dmp-bigdata/docs/wiki/consts-config#consts-typemeger)
+- [script-date](https://github.com/dmp-bigdata/docs/wiki/consts-config#consts-typescript-date)
+- [format-date](https://github.com/dmp-bigdata/docs/wiki/consts-config#consts-typescript-date)
 
 ### cache
 ```json
@@ -34,8 +34,8 @@
     - list
   - batch
 - filters
-  - delete
-  - json
-  - reserve
-  - reset
+  - [delete](https://github.com/dmp-bigdata/docs/wiki/Filter-Config#filter-typedelete)
+  - [json]()
+  - [reserve](https://github.com/dmp-bigdata/docs/wiki/Filter-Config#filter-typereserve)
+  - [reset](https://github.com/dmp-bigdata/docs/wiki/Filter-Config#filter-typereset)
   
