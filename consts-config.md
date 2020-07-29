@@ -1,6 +1,6 @@
 ## consts type=query
 表示此常量值是从查询中初始化，支持从数据库、ES中查询。
-
+配置参数：type、name、cases
 ```json
 {
   "params": [
@@ -68,7 +68,7 @@
 ```
 ## consts type=cut
 表示此常量值是对某个参数进行自定义截取。
-配置参数为：
+配置参数：
 type、name、field、start、stop
 ```json
 {
@@ -351,7 +351,7 @@ type、name、field、start、stop
 ```
 ## consts type=meger
 表示此常量值是对某几个参数按照分隔符进行拼接。
-配置参数为：
+配置参数：
 type、name、items、delimiter
 ```json
 {
