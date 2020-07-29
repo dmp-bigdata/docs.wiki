@@ -11,6 +11,8 @@
 
 ### consts
 - [query](https://github.com/dmp-bigdata/docs/wiki/consts-config)
+- [cut]
+- [merge]
 
 ### cache
 ```json
@@ -33,4 +35,5 @@
   - delete
   - json
   - reserve
+  - reset
   
