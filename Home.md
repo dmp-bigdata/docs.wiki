@@ -16,7 +16,7 @@
 - [script-date](https://github.com/dmp-bigdata/docs/wiki/consts-config#consts-typescript-date)
 - [format-date](https://github.com/dmp-bigdata/docs/wiki/consts-config#consts-typescript-date)
 
-### cache
+### [cache](https://github.com/dmp-bigdata/docs/wiki/cache)
 ```json
 {
  "cache": {
