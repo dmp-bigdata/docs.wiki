@@ -1,9 +1,12 @@
-"cache": {
+```json
+{
+  "cache": {
     "enable": true,
     "round": "d",
     "interval": 86400000
   }
-
+}
+```
 ## enable 是否开启
 
 
